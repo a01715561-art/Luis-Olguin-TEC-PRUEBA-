@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rediseño - YouTube Music</title>
+  <style>
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #222222;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 30px 4%;
+      box-sizing: border-box;
+    }
+
+    .container {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      color: #cc0000;
+      border-bottom: 2px solid #cc0000;
+      padding-bottom: 12px;
+      margin-top: 0;
+      font-size: 28px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #111111;
+      font-size: 20px;
+      margin-top: 35px;
+      border-bottom: 1px solid #eeeeee;
+      padding-bottom: 6px;
+    }
+
+    p, li {
+      font-size: 16px;
+      color: #333333;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+    }
+
+
+    .img-box {
+      margin: 25px 0;
+      text-align: center;
+      background: #fafafa;
+      border: 1px dashed #ccc;
+      border-radius: 6px;
+      padding: 20px;
+    }
+
+    .img-box img {
+      max-width: 100%;
+      max-height: 600px;
+      height: auto;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #666666;
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    .destacado {
+      background: #fff5f5;
+      border-left: 4px solid #cc0000;
+      padding: 15px 20px;
+      margin: 20px 0;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>YOUTUBE MUSIC</h1>
+   
+    <h2>1. Aplicación seleccionada</h2>
+    <p><strong>Nombre de la app:</strong> YouTube Music</p>
+    <p><strong>Funcionalidad elegida:</strong> Creación y gestión de Mezclas Compartidas (Playlists Colaborativas estilo <em>Blend</em>).</p>
+    <p><strong>Explicación</strong> Permitir a dos o más usuarios combinar sus gustos musicales o agregar canciones en tiempo real a una misma lista de reproducción de forma directa y sencilla.</p>
+
+    <!-- FLUJO ACTUAL -->
+    <h2>2. Flujo actual</h2>
+    <p>Actualmente, para realizar una lista colaborativa en la app, el usuario debe seguir estos pasos:</p>
+    <ol>
+      <li>Abrir la aplicación e ir a la pestaña <strong>Biblioteca</strong>.</li>
+      <li>Tocar <strong>"Nueva lista"</strong>, ponerle nombre y presionar "Crear".</li>
+      <li>Entrar a la lista recién creada y presionar el <strong>icono del lápiz</strong> (editar).</li>
+      <li>Buscar la opción <strong>"Colaborar"</strong> dentro del menú de ajustes.</li>
+      <li>Activar el interruptor de colaboración y presionar <strong>"Obtener enlace"</strong>.</li>
+      <li>Enviar el enlace por una app externa (WhatsApp) para que el segundo usuario se una.</li>
+    </ol>
+
+    <div class="img-box">
+      <img src="imagen1.jpeg" alt="Capturas del flujo actual">
+      <div class="caption">Capturas del flujo actual en YouTube Music.</div>
+    </div>
+
+    <div class="img-box">
+      <img src="imagen2.jpeg" alt="Capturas de la activación de colaboración">
+      <div class="caption">Capturas de la activación de colaboración y envío de enlace.</div>
+    </div>
+
+    <h2>3. Análisis UX</h2>
+    <ul>
+      <li><strong>¿Cuántos pasos necesita realizar el usuario?</strong> Requiere varios pasos largos y fragmentados entre crear, configurar y enviar un enlace externo.</li>
+      <li><strong>¿La navegación es clara?</strong> No. La opción de "Colaborar" está oculta en un menú de edición secundario en lugar de ser una acción principal.</li>
+      <li><strong>¿Los botones son fáciles de identificar?</strong> No. Es un texto pequeño dentro de una lista de ajustes sin ningún icono representativo.</li>
+      <li><strong>¿Hay momentos de confusión?</strong> Sí. Dentro de la lista no hay ningún indicador visual (avatares) que muestre qué persona agregó cada canción.</li>
+    </ul>
+
+    <h2>4. Propuesta de diseño</h2>
+    <p>Se rediseñó la interfaz aplicando los siguientes cambios visuales y de interacción:</p>
+    <ul>
+      <li><strong>Acceso directo:</strong> Se añadió el botón <code>"+ Mezcla Compartida"</code> directamente en la Biblioteca.</li>
+      <li><strong>Invitación rápida:</strong> Ventana emergente con acceso directo a contactos frecuentes de Google/YouTube.</li>
+      <li><strong>Jerarquía visual y retroalimentación:</strong> Integración de avatares superpuestos en la portada y pequeños iconos con la foto de perfil del usuario al lado de la canción que aportó.</li>
+    </ul>
+
+    <div class="img-box">
+      <img src="imagen4.jpeg" alt="Mockup propuesta - Biblioteca y Botón de Mezcla">
+      <div class="caption">Rediseño de la pantalla de Biblioteca con acceso directo.</div>
+    </div>
+
+    <div class="img-box">
+      <img src="imagen5.jpeg" alt="Mockup propuesta - Playlist rediseñada con avatares">
+      <div class="caption">Vista de la playlist con avatares e identificación de canciones.</div>
+    </div>
+
+    <h2>5. Flujo propuesto</h2>
+    <div class="destacado">
+      <p><strong>Nuevo proceso optimizado:</strong></p>
+      <ol>
+        <li>Presionar <strong>"+ Mezcla Compartida"</strong> en la Biblioteca.</li>
+        <li>Seleccionar el contacto o presionar <strong>"Enviar invitación"</strong>.</li>
+        <li><strong>¡Listo!</strong> La lista se genera automáticamente combinando los gustos de ambos.</li>
+      </ol>
+    </div>
+
+    <div class="img-box">
+      <img src="imagen6.jpeg" alt="Diagrama comparativo del flujo propuesto">
+      <div class="caption">Comparativa entre el flujo original y el propuesto.</div>
+    </div>
+
+    <h2>6. Justificación</h2>
+    <p>El rediseño reduce el proceso de configuración previa a solo dos toques directos, eliminando la frustración y la fatiga cognitiva del usuario al no tener que buscar dentro de menús de configuración secundarios.</p>
+    <p>Al integrar elementos visuales como las fotos de perfil (avatares) en la cabecera y junto a cada canción, se mejora la jerarquía visual y se promueve la interacción social dentro de YouTube Music, igualando los estándares actuales de la industria.</p>
+
+  </div>
+
+</body>
+</html>
