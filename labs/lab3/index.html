@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking - Tec de Monterrey</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <div>
+            <h1>SMART PARKING</h1>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="introduccion">
+            <h2>Estacionamiento inteligente</h2>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section class="dashboard">
+
+            <article class="tarjeta">
+                <div class="icono">P</div>
+                <h3>Total de espacios</h3>
+                <p id="total">96</p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono icono-rojo">●</div>
+                <h3>Espacios ocupados</h3>
+                <p id="ocupados">0</p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono icono-verde">●</div>
+                <h3>Espacios disponibles</h3>
+                <p id="disponibles">96</p>
+            </article>
+
+            <article class="tarjeta">
+                <div class="icono icono-azul">%</div>
+                <h3>Porcentaje de ocupación</h3>
+                <p id="porcentaje">0%</p>
+            </article>
+
+        </section>
+
+        <!-- BARRA DE OCUPACIÓN -->
+        <section class="panel">
+            <h2>Ocupación del estacionamiento</h2>
+
+            <div class="barra-fondo">
+                <div id="barra-ocupacion"></div>
+            </div>
+
+            <div class="barra-datos">
+                <span id="texto-ocupacion">Ocupación: 0%</span>
+                <span>Capacidad: 96 espacios</span>
+            </div>
+        </section>
+
+        <!-- MAPA -->
+        <section class="panel">
+            <h2>Mapa del estacionamiento</h2>
+
+            <p class="descripcion">
+                Selecciona cualquier cajón para cambiar su estado.
+            </p>
+
+            <div class="mapa">
+                <img
+                    src="estacionamiento.jpeg"
+                    alt="Fotografía del estacionamiento"
+                >
+
+                <svg
+                    id="mapa-cajones"
+                    viewBox="0 0 618 508"
+                    preserveAspectRatio="none">
+                </svg>
+            </div>
+
+            <div class="leyenda">
+                <span>
+                    <i class="leyenda-verde"></i>
+                    Disponible
+                </span>
+
+                <span>
+                    <i class="leyenda-rojo"></i>
+                    Ocupado
+                </span>
+
+                <span>
+                    <i class="leyenda-azul"></i>
+                    Seleccionado
+                </span>
+            </div>
+
+            <p id="mensaje" class="mensaje">
+                Selecciona un cajón para consultar su estado.
+            </p>
+        </section>
+
+        <!-- CONTROLES -->
+        <section class="panel">
+            <h2>Control del estacionamiento</h2>
+
+            <p class="descripcion">
+                Consulta y modifica la disponibilidad de los espacios.
+            </p>
+
+            <div class="botones">
+                <button id="todos">Mostrar todos</button>
+                <button id="disponiblesBtn" class="boton-verde">
+                    Disponibles
+                </button>
+                <button id="ocupadosBtn" class="boton-rojo">
+                    Ocupados
+                </button>
+            </div>
+
+            <div class="controles">
+                <button id="pausar" class="boton-naranja">
+                    Pausar simulación
+                </button>
+
+                <button id="cambiar">
+                    Simular entrada/salida
+                </button>
+
+                <button id="reiniciar" class="boton-gris">
+                    Reiniciar estacionamiento
+                </button>
+            </div>
+
+            <div class="informacion">
+                <p>
+                    <strong>Última actualización:</strong>
+                    <span id="actualizacion">--:--:--</span>
+                </p>
+
+                <p>
+                    <strong>Intervalo de lectura:</strong>
+                    5 segundos
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
